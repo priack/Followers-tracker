@@ -310,7 +310,7 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 131563,joe-klipfel-presents-solo-game-of-the-month,4-Game Bundle,70,59,False,False,False,2026-11-26T10:05:28Z
 131564,joe-klipfel-presents-solo-game-of-the-month,All Print-n-Plays,20,15,False,False,False,2026-11-26T10:05:28Z
 131573,joe-klipfel-presents-solo-game-of-the-month,Rome: Fate of an Empire (Deluxe)(Reprint),39,39,False,False,False,2026-11-26T10:05:28Z
-131697,WhoAmI,Identity: Apartment Owner,250,150,True,False,True,2026-11-26T20:05:11Z
+131697,WhoAmI,Identity: Resident,500,250,True,False,True,2026-11-29T10:05:01Z
 131716,wild-conversations,Digital Deck,10,10,False,False,False,2026-11-21T20:05:40Z
 131753,joe-klipfel-presents-solo-game-of-the-month,All In,100,79,True,False,False,2026-11-26T10:05:28Z
 131761,marco-polo-deluxe-master-set,All Gameplay,160,133,False,False,False,2026-11-26T10:05:28Z
@@ -326,7 +326,7 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 131974,dice-valley,DICE VALLEY BASIC SET (UK),22.5,15,False,False,False,2026-11-26T10:05:28Z
 131975,dice-valley,DICE VALLEY ALL-IN (UK),35,29.16,False,False,False,2026-11-26T10:05:28Z
 132025,dice-quest,Dice Quest GF Exclusive Edition Bundle,60,55,True,False,False,2026-11-26T10:05:28Z
-132062,WhoAmI,Identity: House Owner,500,500,False,False,True,2026-11-26T20:05:11Z
+132062,WhoAmI,Identity: Gang Member,1000,500,False,False,True,2026-11-29T10:05:01Z
 132243,thebreach-reprint-hellcoreexpansion,Net-Crawler,386,219,False,False,False,2026-11-26T10:05:28Z
 132258,low-orbit-online,Custom wing logo,12,11,False,False,False,2026-11-26T10:05:28Z
 132310,mindbug-dinopunk,Warlord Pledge (New Deluxe All-In + Big Box) (UK),99,82.5,False,False,False,2026-11-26T10:05:28Z
