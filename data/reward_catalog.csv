@@ -1,5 +1,7 @@
 product_id,project_url_name,reward_name,price,effective_price,is_featured,is_most_popular,has_limited_stock,updated_at
 102162,starheroes,Immortality,11000,11000,False,False,True,2026-11-26T10:05:28Z
+103244,all-cats-are-beautiful,Propaganda Edition,24,18,False,False,False,2026-12-01T20:05:14Z
+103266,all-cats-are-beautiful,The Pocket Library,48,38,False,False,False,2026-12-01T20:05:14Z
 103641,the-longpack-way---how-to-make-a-board-game,Just A Book,19.99,16.99,False,False,False,2026-12-01T09:42:29Z
 103642,the-longpack-way---how-to-make-a-board-game,All-in premium (Gamefound Special Edition),74.98,49.99,False,False,False,2026-12-01T09:42:29Z
 104499,dice-quest,Dice Quest: The Tower of the Elephant - Retail Edition,16.5,16.5,False,False,False,2026-12-01T09:42:29Z
@@ -84,7 +86,13 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 127574,agoro-road-and-agoro-camp,Your name in the games,5,5,False,False,False,2026-11-26T10:05:28Z
 127575,agoro-road-and-agoro-camp,Super early bird: both games,45,25,False,False,False,2026-11-26T10:05:28Z
 127599,biozero-tokyo,Starter Edition,15,12,False,False,False,2026-12-01T09:42:29Z
+127621,akuma-shielding-season-3,EARLY BIRD 40+3 Free Packs 100m,59.5,59.5,True,False,False,2026-12-01T20:05:14Z
 127638,ennemis-publics-premieres-extensions,Tapis BABS,25,17,False,False,False,2026-12-01T09:42:29Z
+127659,akuma-shielding-season-3,60 + 2 Free packs 100m,89.4,89.4,False,False,False,2026-12-01T20:05:14Z
+127661,akuma-shielding-season-3,70 + 2 Free Pack 60m,69.3,69.3,False,False,False,2026-12-01T20:05:14Z
+127663,akuma-shielding-season-3,90 + 3 Free Pack 60m,89.1,89.1,False,False,False,2026-12-01T20:05:14Z
+127664,akuma-shielding-season-3,40+1 Free Pack 100m,59.5,59.5,False,False,False,2026-12-01T20:05:14Z
+127665,akuma-shielding-season-3,80 + 3 Free packs 100m,119.2,119.2,False,False,False,2026-12-01T20:05:14Z
 127759,heroes-of-gravehold,Defender of Gravehold,79,79,False,False,False,2026-11-21T20:05:40Z
 127788,feed-the-kraken-sea-of-shadows,⛵ Expansion - Feed the Kraken: Sea of Shadows Deluxe,67.23,60,True,False,False,2026-12-01T09:42:29Z
 127793,feed-the-kraken-sea-of-shadows,⚓ Base Game - Feed the Kraken Black Box Deluxe,100.84,90,False,False,False,2026-12-01T09:42:29Z
@@ -243,7 +251,9 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 130272,galaxy-unwritten,WARSHIP DESIGNER,4000,4000,False,False,False,2026-12-01T09:42:29Z
 130273,galaxy-unwritten,HEAVY SHIP DESIGNER,8000,8000,False,False,False,2026-12-01T09:42:29Z
 130274,galaxy-unwritten,CAPITAL LEGACY,25000,25000,False,False,False,2026-12-01T09:42:29Z
+130278,mortal-ground,Digital Edition,35,25,False,False,False,2026-12-01T20:05:14Z
 130281,keyforge-online,Eternal Appreciation,5,5,False,False,False,2026-12-01T09:42:29Z
+130282,mortal-ground,Complete Combo,60,49,True,False,False,2026-12-01T20:05:14Z
 130336,somnonautas,Pack Soñador lúcido para tiendas,346.74,220.08,False,False,False,2026-11-26T20:05:11Z
 130338,somnonautas,Pack Somnautas para tiendas x5,177.9,109.4,False,False,False,2026-11-26T20:05:11Z
 130341,true-wind-the-sailing-sim-where-the-boat-is-computed,Supporter flag in online races,0,0,False,False,False,2026-12-01T09:42:29Z
@@ -299,6 +309,7 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 131249,hagglethorn-hollow-evermaze,Stone Maze PAINTED — 46 Painted Prints + Stone Maze STLs (Limited to 5),1149,1149,False,False,True,2026-11-26T10:05:28Z
 131250,hagglethorn-hollow-evermaze,Evermaze All-In PAINTED — 116 Core Painted Prints + Bonuses + All STLs (Limited to 5),2299,2299,False,False,True,2026-11-26T10:05:28Z
 131294,Ultimate-TCG-and-Miniature-Storage,Universal Card Storage Case 1500+,30,30,False,False,False,2026-11-15T07:21:29Z
+131392,scoundrels,Scoundrels Core Pledge,85,85,False,False,False,2026-12-01T20:05:14Z
 131489,new-dice-towers-2026,e-Raptor Deluxe Boxes  UV-Printed Insert Compatible with: Lands of Evershade  (Yellow),130,130,False,False,False,2026-12-01T09:42:29Z
 131490,new-dice-towers-2026,e-Raptor Deluxe Boxes  UV-Printed Insert Compatible with: Tainted Grail Kings of Ruin,97,97,False,False,False,2026-12-01T09:42:29Z
 131491,new-dice-towers-2026,e-Raptor Deluxe Boxes  UV-Printed Insert Compatible with: Nemesis Retaliation,105,105,False,False,False,2026-12-01T09:42:29Z
@@ -316,7 +327,14 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 131563,joe-klipfel-presents-solo-game-of-the-month,4-Game Bundle,70,59,False,False,False,2026-12-01T09:42:29Z
 131564,joe-klipfel-presents-solo-game-of-the-month,All Print-n-Plays,20,15,False,False,False,2026-12-01T09:42:29Z
 131573,joe-klipfel-presents-solo-game-of-the-month,Rome: Fate of an Empire (Deluxe)(Reprint),39,39,False,False,False,2026-12-01T09:42:29Z
+131652,the-narrowing-coast,HUNT - Physical,160,135,True,False,False,2026-12-01T20:05:14Z
+131653,the-narrowing-coast,HUNT - Digital,80,65,False,False,False,2026-12-01T20:05:14Z
+131654,the-narrowing-coast,TERRITORY - Physical,295,236,False,False,False,2026-12-01T20:05:14Z
+131655,the-narrowing-coast,TERRITORY - Digital,113,90,False,False,False,2026-12-01T20:05:14Z
+131657,the-narrowing-coast,DOMINANCE - Digital,329,246,False,False,False,2026-12-01T20:05:14Z
+131658,the-narrowing-coast,DOMINANCE - Physical,1105,828,False,False,False,2026-12-01T20:05:14Z
 131697,WhoAmI,Identity: Resident,500,250,True,False,True,2026-11-29T10:05:01Z
+131714,akuma-shielding-season-3,50 + 1 Free Pack 60m,49.5,49.5,False,False,False,2026-12-01T20:05:14Z
 131716,wild-conversations,Digital Deck,10,10,False,False,False,2026-11-21T20:05:40Z
 131753,joe-klipfel-presents-solo-game-of-the-month,All In,100,79,True,False,False,2026-12-01T09:42:29Z
 131761,marco-polo-deluxe-master-set,All Gameplay,160,133,False,False,False,2026-11-26T10:05:28Z
@@ -338,13 +356,16 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 131943,dust-in-the-wind,Purple Haze  - Gameplay Bundle,265,179,False,False,False,2026-12-01T09:42:29Z
 131974,dice-valley,DICE VALLEY BASIC SET (UK),22.5,15,False,False,False,2026-12-01T09:42:29Z
 131975,dice-valley,DICE VALLEY ALL-IN (UK),35,29.16,False,False,False,2026-12-01T09:42:29Z
+131984,the-caroling-challenge,The Caroling Challenge,15,15,False,False,False,2026-12-01T20:05:14Z
 131989,new-dice-towers-2026,e-Raptor Deluxe Display  UV-Printed Insert Compatible with: Dragon Eclipse: Collector’s Edition,145,145,False,False,False,2026-12-01T09:42:29Z
+131990,the-caroling-challenge,Christmas Bundle,30,25,True,False,False,2026-12-01T20:05:14Z
+132003,the-caroling-challenge,Ultimate PnP Bundle,70,49,False,False,False,2026-12-01T20:05:14Z
 132025,dice-quest,Dice Quest GF Exclusive Edition Bundle,60,55,True,False,False,2026-12-01T09:42:29Z
 132062,WhoAmI,Identity: Gang Member,1000,500,False,False,True,2026-11-29T10:05:01Z
 132099,new-dice-towers-2026,e-Raptor Deluxe Boxes  UV-Printed Insert Compatible with: Dragon Eclipse: Collector’s Edition,130,130,False,False,False,2026-12-01T09:42:29Z
 132119,d100-npc-workbook--create-compelling-characters-with-ease,Digital Copy (PDF Only),4,4,False,False,False,2026-12-01T09:42:29Z
 132121,d100-npc-workbook--create-compelling-characters-with-ease,Physical Copy Only,12,12,False,False,False,2026-12-01T09:42:29Z
-132124,d100-npc-workbook--create-compelling-characters-with-ease,Phyiscal Copy & Digital PDF Combo,14,14,True,False,False,2026-12-01T09:42:29Z
+132124,d100-npc-workbook--create-compelling-characters-with-ease,Physical Copy & Digital PDF Combo,14,14,True,False,False,2026-12-01T20:05:14Z
 132138,new-dice-towers-2026,e-Raptor Deluxe Boxes  UV-Printed Insert Compatible with: Lands of Evershade (Black),130,130,True,False,False,2026-12-01T09:42:29Z
 132159,new-dice-towers-2026,Collector Bundle,300,300,False,False,False,2026-12-01T09:42:29Z
 132166,new-dice-towers-2026,Ultimate Bundle,400,400,False,False,False,2026-12-01T09:42:29Z
@@ -356,12 +377,34 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 132314,mindbug-dinopunk,Overlord Pledge (All Deluxe Legacy Bundle) (UK),325,249,False,False,False,2026-12-01T09:42:29Z
 132355,dice-quest,Dice Quest: The Tower of the Elephant - GF Exclusive Edition,30,30,False,False,False,2026-12-01T09:42:29Z
 132361,dice-quest,Dice Quest: The Dunwich Horror - GF Exclusive Edition,30,30,False,False,False,2026-12-01T09:42:29Z
+132382,all-cats-are-beautiful,Retail — The Local Cell (All Cats x6),144,72,False,False,False,2026-12-01T20:05:14Z
+132383,all-cats-are-beautiful,Retail — The Revolutionary Network (All Cats x13),288,144,False,False,False,2026-12-01T20:05:14Z
+132384,all-cats-are-beautiful,Retail — The Pocket Collection (All Cats x7 + Oniria x6),288,144,False,False,False,2026-12-01T20:05:14Z
 132385,keyforge-online,Glimmer of Hope,20,20,False,False,False,2026-12-01T09:42:29Z
+132456,all-cats-are-beautiful,Fanfare et Révolution (All-In),59,49,True,False,False,2026-12-01T20:05:14Z
 132548,mindbug-dinopunk,Mutant Pledge (New Deluxe All-In) (UK),94,74,False,False,False,2026-12-01T09:42:29Z
+132551,the-book-women,The Book Women,70,48,True,False,False,2026-12-01T20:05:14Z
+132553,the-book-women,Pack 3 The Book Women,210,135,False,False,False,2026-12-01T20:05:14Z
+132554,the-book-women,Exclusive for Stores Pack 8 The Book Women,310,310,False,False,False,2026-12-01T20:05:14Z
+132581,the-waste-of-parts-siren-signals,Siren Signals Expansion ONLY,69,49,False,False,False,2026-12-01T20:05:14Z
 132601,WhoAmI,Supporter: Gang Member,60,60,False,False,False,2026-11-26T20:05:11Z
 132602,WhoAmI,Supporter: OG,100,100,False,False,False,2026-11-26T20:05:11Z
-132605,WhoAmI,BOT OS Profile,150,150,False,False,False,2026-11-26T20:05:11Z
+132605,WhoAmI,BOT OS Profile,150,150,False,False,False,2026-12-01T20:05:14Z
+132857,the-waste-of-parts-siren-signals,Siren Signals Expansion + Mech Miniature,79,59,False,False,False,2026-12-01T20:05:14Z
+132859,the-waste-of-parts-siren-signals,The Waste of Parts + Siren Signals,188,148,True,False,False,2026-12-01T20:05:14Z
+132869,scoundrels,Scoundrels Deluxe Pledge,160,155,False,False,False,2026-12-01T20:05:14Z
+132870,scoundrels,Scoundrels & S.T.A.L.K.E.R. Core Bundle,180,175,False,False,False,2026-12-01T20:05:14Z
+132872,scoundrels,Looter Pledge,204,195,False,False,False,2026-12-01T20:05:14Z
+132873,scoundrels,Mayhem in Firstlight Pledge,324,299,True,False,False,2026-12-01T20:05:14Z
+132934,the-waste-of-parts-siren-signals,Everything New!,183,106,False,False,False,2026-12-01T20:05:14Z
+132936,the-waste-of-parts-siren-signals,All-In,364,253,False,False,False,2026-12-01T20:05:14Z
 71502,starheroes,All Four Starter Decks,75,75,False,False,False,2026-11-26T10:05:28Z
+80695,the-final-curse-of-dracula,Commoner,14,14,False,False,False,2026-12-01T20:05:14Z
+80713,the-final-curse-of-dracula,Villager,19,19,False,False,False,2026-12-01T20:05:14Z
+80723,the-final-curse-of-dracula,Collector,24,24,True,False,False,2026-12-01T20:05:14Z
+80725,the-final-curse-of-dracula,Real Patron,100,100,False,False,False,2026-12-01T20:05:14Z
+80737,the-final-curse-of-dracula,Retailer,84,84,False,False,False,2026-12-01T20:05:14Z
+80738,the-final-curse-of-dracula,Collector Retailer,186,186,False,False,False,2026-12-01T20:05:14Z
 88461,xanathar-cable-guy,Guild Members Pledge,80,80,False,False,False,2026-11-26T10:05:28Z
 88477,xanathar-cable-guy,Sylgar's Favourite Pledge,120,120,False,False,False,2026-11-26T10:05:28Z
 89762,xanathar-cable-guy,Eleven Eyes of Xanathar Pledge,150,150,True,False,False,2026-11-26T10:05:28Z
