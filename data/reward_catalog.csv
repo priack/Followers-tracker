@@ -390,14 +390,20 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 132601,WhoAmI,Supporter: Gang Member,60,60,False,False,False,2026-11-26T20:05:11Z
 132602,WhoAmI,Supporter: OG,100,100,False,False,False,2026-11-26T20:05:11Z
 132605,WhoAmI,BOT OS Profile,150,150,False,False,False,2026-12-01T20:05:14Z
+132664,kingdoms-tcg--the-expansion,The Collector's Very Important Patron (V.I.P.),555,300,False,False,False,2026-12-02T10:05:21Z
+132819,kingdoms-tcg--the-expansion,The Collector's Patron,230,150,False,False,False,2026-12-02T10:05:21Z
+132820,kingdoms-tcg--the-expansion,The Collector's Apprentice,140,75,False,False,False,2026-12-02T10:05:21Z
+132821,kingdoms-tcg--the-expansion,The Collector,1005,750,False,False,False,2026-12-02T10:05:21Z
 132857,the-waste-of-parts-siren-signals,Siren Signals Expansion + Mech Miniature,79,59,False,False,False,2026-12-01T20:05:14Z
 132859,the-waste-of-parts-siren-signals,The Waste of Parts + Siren Signals,188,148,True,False,False,2026-12-01T20:05:14Z
 132869,scoundrels,Scoundrels Deluxe Pledge,160,155,False,False,False,2026-12-01T20:05:14Z
 132870,scoundrels,Scoundrels & S.T.A.L.K.E.R. Core Bundle,180,175,False,False,False,2026-12-01T20:05:14Z
 132872,scoundrels,Looter Pledge,204,195,False,False,False,2026-12-01T20:05:14Z
 132873,scoundrels,Mayhem in Firstlight Pledge,324,299,True,False,False,2026-12-01T20:05:14Z
+132910,kingdoms-tcg--the-expansion,Ye Olde Shoppe,1035,600,False,False,False,2026-12-02T10:05:21Z
 132934,the-waste-of-parts-siren-signals,Everything New!,183,106,False,False,False,2026-12-01T20:05:14Z
 132936,the-waste-of-parts-siren-signals,All-In,364,253,False,False,False,2026-12-01T20:05:14Z
+133015,kingdoms-tcg--the-expansion,The Fiend,230,180,True,False,False,2026-12-02T10:05:21Z
 71502,starheroes,All Four Starter Decks,75,75,False,False,False,2026-11-26T10:05:28Z
 80695,the-final-curse-of-dracula,Commoner,14,14,False,False,False,2026-12-01T20:05:14Z
 80713,the-final-curse-of-dracula,Villager,19,19,False,False,False,2026-12-01T20:05:14Z
