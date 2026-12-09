@@ -413,6 +413,9 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 133130,dark-blood-anathema,Dark Blood - Reprint,150,150,False,False,False,2026-12-08T20:04:59Z
 133132,dark-blood-anathema,Profane Pledge,239,239,True,False,False,2026-12-08T20:04:59Z
 133135,dark-blood-anathema,Damnation Pledge,109,109,False,False,False,2026-12-08T20:04:59Z
+133365,kingdoms-tcg--the-expansion,The Collector's Original Very Important Patron (V.I.P.),555,300,False,False,False,2026-12-09T10:05:06Z
+133366,kingdoms-tcg--the-expansion,The Original Collector,1005,750,False,False,False,2026-12-09T10:05:06Z
+133367,kingdoms-tcg--the-expansion,Original Ye Olde Shoppe,1035,600,False,False,False,2026-12-09T10:05:06Z
 71502,starheroes,All Four Starter Decks,75,75,False,False,False,2026-11-26T10:05:28Z
 80695,the-final-curse-of-dracula,Commoner,14,14,False,False,False,2026-12-05T10:05:20Z
 80713,the-final-curse-of-dracula,Villager,19,19,False,False,False,2026-12-05T10:05:20Z
