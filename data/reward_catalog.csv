@@ -416,6 +416,11 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 132953,UOC-dragonrealm,Big Ol Bundle,410,410,False,False,False,2026-12-11T20:04:59Z
 132954,UOC-dragonrealm,Booster Box,140,140,False,False,False,2026-12-11T20:04:59Z
 133015,kingdoms-tcg--the-expansion,The Fiend,230,180,True,False,False,2026-12-11T20:04:59Z
+133098,bobrium,FOREST SUPPORTER,5,5,False,False,False,2026-12-12T10:05:09Z
+133099,bobrium,FOUNDER BOBR,10,10,False,False,False,2026-12-12T10:05:09Z
+133100,bobrium,ARCANE WARRIOR,25,25,True,False,False,2026-12-12T10:05:09Z
+133101,bobrium,LEGENDARY BOBR,50,50,False,False,False,2026-12-12T10:05:09Z
+133102,bobrium,BOBRIUM PIONEER,100,100,False,False,False,2026-12-12T10:05:09Z
 133103,kingdoms-tcg--the-expansion,The Fiend's Apprentice,30,20,False,False,False,2026-12-11T20:04:59Z
 133125,dark-blood-anathema,Dark Blood: Anathema Expansion,89,89,False,False,False,2026-12-11T20:04:59Z
 133130,dark-blood-anathema,Dark Blood - Reprint,150,150,False,False,False,2026-12-11T20:04:59Z
