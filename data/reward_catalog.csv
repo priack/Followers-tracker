@@ -335,7 +335,7 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 131655,the-narrowing-coast,TERRITORY - Digital,113,90,False,False,False,2026-12-11T20:04:59Z
 131657,the-narrowing-coast,DOMINANCE - Digital,329,246,False,False,False,2026-12-11T20:04:59Z
 131658,the-narrowing-coast,DOMINANCE - Physical,1105,828,False,False,False,2026-12-11T20:04:59Z
-131697,WhoAmI,Identity: Resident,500,250,True,False,True,2026-11-29T10:05:01Z
+131697,WhoAmI,Identity: Resident,250,125,False,False,True,2026-12-12T20:05:09Z
 131714,akuma-shielding-season-3,50 + 1 Free Pack 60m,49.5,49.5,False,False,False,2026-12-05T10:05:20Z
 131716,wild-conversations,Digital Deck,10,10,False,False,False,2026-11-21T20:05:40Z
 131753,joe-klipfel-presents-solo-game-of-the-month,All In,100,79,True,False,False,2026-12-11T20:04:59Z
@@ -366,7 +366,8 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 132005,UOC-dragonrealm,Fight Night: Hunters Vs Merfolk,35,35,False,False,False,2026-12-11T20:04:59Z
 132006,UOC-dragonrealm,Fight Night: Elves Vs Dwarves,35,35,False,False,False,2026-12-11T20:04:59Z
 132025,dice-quest,Dice Quest GF Exclusive Edition Bundle,60,55,False,False,False,2026-12-11T20:04:59Z
-132062,WhoAmI,Identity: Gang Member,1000,500,False,False,True,2026-11-29T10:05:01Z
+132062,WhoAmI,Identity: Gang Member,500,250,True,False,True,2026-12-12T20:05:09Z
+132064,WhoAmI,Identity,150,150,False,False,False,2026-12-12T20:05:09Z
 132098,dice-quest,All-In Dice Quest GF Exclusive Edition ,115,80,True,False,False,2026-12-11T20:04:59Z
 132099,new-dice-towers-2026,Insert Compatible with: Dragon Eclipse: Collector’s Edition Deluxe Boxes,130,130,False,False,False,2026-12-11T20:04:59Z
 132119,d100-npc-workbook--create-compelling-characters-with-ease,Digital Copy (PDF Only),4,4,False,False,False,2026-12-11T20:04:59Z
