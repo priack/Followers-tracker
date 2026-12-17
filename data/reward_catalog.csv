@@ -12,6 +12,7 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 106086,microcosm,Research Assistant Bundle,102,84,False,False,False,2026-11-21T20:05:40Z
 109719,low-orbit-online,Basic game development support,10,10,True,False,False,2026-12-16T22:44:14Z
 111207,sunlits-eulogy,Sunlit's Eulogy,72,72,True,False,False,2026-12-16T22:44:14Z
+117794,Era-of-Pioneers,Era of Pioneers - Deluxe,78,57,True,False,False,2026-12-17T20:05:09Z
 119041,somnonautas,Somnonautas Digital,18.27,16.35,False,False,False,2026-11-26T10:05:28Z
 119044,somnonautas,Somnautas físico,35.58,33.65,False,False,False,2026-11-26T10:05:28Z
 119053,somnonautas,Pack Soñador Plácido,76.93,50,False,False,False,2026-11-26T20:05:11Z
@@ -407,6 +408,7 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 132746,tiny-dungeon-ed-10-aniversario,TINY DUNGEON 10º ANIVERSARIO DE LUXE,150,100,True,False,False,2026-12-16T22:44:14Z
 132748,tiny-dungeon-ed-10-aniversario,TINY DUNGEON 10º ANIVERSARIO,70,50,False,False,False,2026-12-16T22:44:14Z
 132752,tiny-dungeon-ed-10-aniversario,CRÓNICAS DEL VIEJO REINO,30,30,False,False,False,2026-12-16T22:44:14Z
+132763,Era-of-Pioneers,Era Of Pioneers - Deluxe - All In (One Box),116,89,False,False,False,2026-12-17T20:05:09Z
 132819,kingdoms-tcg--the-expansion,The Collector's Patron,230,150,False,False,False,2026-12-16T22:44:14Z
 132820,kingdoms-tcg--the-expansion,The Collector's Apprentice,140,75,False,False,False,2026-12-16T22:44:14Z
 132821,kingdoms-tcg--the-expansion,The Collector,1005,750,False,False,False,2026-12-16T22:44:14Z
