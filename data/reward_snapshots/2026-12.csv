@@ -6738,3 +6738,69 @@ ts_utc,project_url_name,hours_since_launch,product_id,reward_name,price,effectiv
 2026-12-24T20:05:18Z,bobrium,301.94,133099,FOUNDER BOBR,10,10,0,False,False,False,
 2026-12-24T20:05:18Z,bobrium,301.94,133101,LEGENDARY BOBR,50,50,0,False,False,False,
 2026-12-24T20:05:18Z,bobrium,301.94,133102,BOBRIUM PIONEER,100,100,0,False,False,False,
+2026-12-25T10:04:46Z,scoundrels,569.08,132873,Mayhem in Firstlight Pledge,324,299,1170,True,False,False,
+2026-12-25T10:04:46Z,scoundrels,569.08,131392,Scoundrels Core Pledge,85,85,3100,False,False,False,
+2026-12-25T10:04:46Z,scoundrels,569.08,132869,Scoundrels Deluxe Pledge,160,155,741,False,False,False,
+2026-12-25T10:04:46Z,scoundrels,569.08,132870,Scoundrels & S.T.A.L.K.E.R. Core Bundle,180,175,163,False,False,False,
+2026-12-25T10:04:46Z,scoundrels,569.08,132872,Looter Pledge,204,195,2606,False,False,False,
+2026-12-25T10:04:46Z,scoundrels,569.08,133463,Master's in Crime Pledge,431,389,1584,False,False,False,
+2026-12-25T10:04:46Z,scoundrels,569.08,133464,Scoundrels & S.T.A.L.K.E.R. Ultimate Bundle,737,659,134,False,False,False,
+2026-12-25T10:04:46Z,emberobsidian-protocol-new-faction-guardian-of-freedom,238.08,127481,GOF-Corebox,109,90,28,True,False,False,
+2026-12-25T10:04:46Z,emberobsidian-protocol-new-faction-guardian-of-freedom,238.08,127482,GOF-Hunter,96,80,14,False,False,False,
+2026-12-25T10:04:46Z,emberobsidian-protocol-new-faction-guardian-of-freedom,238.08,127483,GOF-Justice,109,80,15,False,False,False,
+2026-12-25T10:04:46Z,emberobsidian-protocol-new-faction-guardian-of-freedom,238.08,127484,GOF-All in,314,250,239,False,False,False,
+2026-12-25T10:04:46Z,the-book-women,571.08,132551,The Book Women,70,48,1933,True,False,False,
+2026-12-25T10:04:46Z,the-book-women,571.08,132553,Pack 3 The Book Women,210,135,29,False,False,False,
+2026-12-25T10:04:46Z,the-book-women,571.08,132554,Exclusive for Stores Pack 8 The Book Women,310,310,31,False,False,False,
+2026-12-25T10:04:46Z,Era-of-Pioneers,186.08,117794,Era of Pioneers - Deluxe,78,57,172,True,False,False,
+2026-12-25T10:04:46Z,Era-of-Pioneers,186.08,132763,Era Of Pioneers - Deluxe - All In (One Box),116,89,252,False,False,False,
+2026-12-25T10:04:46Z,orchestra,380.08,132906,ORCHESTRA DELUXE,77,68,51,True,False,True,289
+2026-12-25T10:04:46Z,orchestra,380.08,132909,FOLLOWER ALL-IN,131,120,44,False,False,False,289
+2026-12-25T10:04:46Z,orchestra,380.08,132912,ORCHESTRA ALL-IN,140,125,16,False,False,False,289
+2026-12-25T10:04:46Z,tiny-dungeon-ed-10-aniversario,238.83,132746,TINY DUNGEON 10º ANIVERSARIO DE LUXE,150,100,21,True,False,False,
+2026-12-25T10:04:46Z,tiny-dungeon-ed-10-aniversario,238.83,132752,CRÓNICAS DEL VIEJO REINO,30,30,1,False,False,False,
+2026-12-25T10:04:46Z,tiny-dungeon-ed-10-aniversario,238.83,132748,TINY DUNGEON 10º ANIVERSARIO,70,50,1,False,False,False,
+2026-12-25T10:04:46Z,tiny-dungeon-ed-10-aniversario,238.83,133691,TIENDAS: 3 PACKS DE LUXE,200,200,2,False,False,False,
+2026-12-25T10:04:46Z,kingdoms-tcg--the-expansion,564.58,133015,The Fiend,230,180,1,True,False,False,43
+2026-12-25T10:04:46Z,kingdoms-tcg--the-expansion,564.58,133103,The Fiend's Apprentice,30,20,2,False,False,False,
+2026-12-25T10:04:46Z,kingdoms-tcg--the-expansion,564.58,132820,The Collector's Apprentice,140,75,0,False,False,False,285
+2026-12-25T10:04:46Z,kingdoms-tcg--the-expansion,564.58,132819,The Collector's Patron,230,150,1,False,False,False,0
+2026-12-25T10:04:46Z,kingdoms-tcg--the-expansion,564.58,133365,The Collector's Very Important Patron (V.I.P.),554.99,299.99,0,False,False,False,43
+2026-12-25T10:04:46Z,kingdoms-tcg--the-expansion,564.58,133366,The Original Collector,1004.99,749.99,0,False,False,False,14
+2026-12-25T10:04:46Z,kingdoms-tcg--the-expansion,564.58,132821,The Collector,1005,750,3,False,False,False,0
+2026-12-25T10:04:46Z,kingdoms-tcg--the-expansion,564.58,133367,Original Ye Olde Shoppe,1034.99,599.99,0,False,False,False,7
+2026-12-25T10:04:46Z,kingdoms-tcg--the-expansion,564.58,132910,Ye Olde Shoppe,1035,600,1,False,False,False,0
+2026-12-25T10:04:46Z,UOC-dragonrealm,330.08,132004,The Bundle,210,200,4,True,False,False,
+2026-12-25T10:04:46Z,UOC-dragonrealm,330.08,132005,Fight Night: Hunters Vs Merfolk,35,35,1,False,False,False,
+2026-12-25T10:04:46Z,UOC-dragonrealm,330.08,132006,Fight Night: Elves Vs Dwarves,35,35,0,False,False,False,
+2026-12-25T10:04:46Z,UOC-dragonrealm,330.08,132954,Booster Box,140,140,1,False,False,False,
+2026-12-25T10:04:46Z,UOC-dragonrealm,330.08,132953,Big Ol Bundle,410,410,0,False,False,False,
+2026-12-25T10:04:46Z,UOC-dragonrealm,330.08,133393,LGS TIER ONE,600,600,0,False,False,False,
+2026-12-25T10:04:46Z,UOC-dragonrealm,330.08,133394,LGS TIER TWO,860,860,0,False,False,False,
+2026-12-25T10:04:46Z,the-barmik-challenge,234.08,126458,The Barmik Challenge – Core Game,35,30,14,True,False,False,
+2026-12-25T10:04:46Z,the-final-curse-of-dracula,572.08,80723,Collector,24,24,22,True,False,False,
+2026-12-25T10:04:46Z,the-final-curse-of-dracula,572.08,80695,Commoner,14,14,4,False,False,False,
+2026-12-25T10:04:46Z,the-final-curse-of-dracula,572.08,80713,Villager,19,19,2,False,False,False,
+2026-12-25T10:04:46Z,the-final-curse-of-dracula,572.08,80737,Retailer,84,84,0,False,False,False,
+2026-12-25T10:04:46Z,the-final-curse-of-dracula,572.08,80725,Real Patron,100,100,0,False,False,False,
+2026-12-25T10:04:46Z,the-final-curse-of-dracula,572.08,80738,Collector Retailer,186,186,0,False,False,False,
+2026-12-25T10:04:46Z,true-wind-the-sailing-sim-where-the-boat-is-computed,1266.08,129712,Crew,15,15,4,True,False,False,
+2026-12-25T10:04:46Z,true-wind-the-sailing-sim-where-the-boat-is-computed,1266.08,130341,Supporter flag in online races,0,0,7,False,False,False,
+2026-12-25T10:04:46Z,true-wind-the-sailing-sim-where-the-boat-is-computed,1266.08,129711,Deckhand,5,5,0,False,False,False,
+2026-12-25T10:04:46Z,true-wind-the-sailing-sim-where-the-boat-is-computed,1266.08,129713,Skipper,35,35,0,False,False,False,
+2026-12-25T10:04:46Z,true-wind-the-sailing-sim-where-the-boat-is-computed,1266.08,129714,Navigator,75,75,1,False,False,False,49
+2026-12-25T10:04:46Z,true-wind-the-sailing-sim-where-the-boat-is-computed,1266.08,129715,Sail Name,150,150,1,False,False,False,99
+2026-12-25T10:04:46Z,true-wind-the-sailing-sim-where-the-boat-is-computed,1266.08,129716,Sail Art,500,500,0,False,False,False,50
+2026-12-25T10:04:46Z,true-wind-the-sailing-sim-where-the-boat-is-computed,1266.08,129717,Your Boat,2500,2500,0,False,False,False,10
+2026-12-25T10:04:46Z,true-wind-the-sailing-sim-where-the-boat-is-computed,1266.08,129718,Fleet Sponsor,5000,5000,0,False,False,False,5
+2026-12-25T10:04:46Z,gunner,947.08,128918,GUNNER RECRUIT,15,15,0,True,False,False,
+2026-12-25T10:04:46Z,gunner,947.08,128917,GUNNER SUPPORTER,5,5,0,False,False,False,
+2026-12-25T10:04:46Z,gunner,947.08,128919,GUNNER VETERAN,25,25,1,False,False,False,
+2026-12-25T10:04:46Z,gunner,947.08,128920,LEGENDARY GUNNER,50,50,0,False,False,False,
+2026-12-25T10:04:46Z,low-orbit-online,738.08,109719,Basic game development support,10,10,0,True,False,False,1
+2026-12-25T10:04:46Z,low-orbit-online,738.08,132258,Silver game development support,12,12,1,False,False,False,
+2026-12-25T10:04:46Z,bobrium,315.93,133100,ARCANE WARRIOR,25,25,0,True,False,False,
+2026-12-25T10:04:46Z,bobrium,315.93,133098,FOREST SUPPORTER,5,5,0,False,False,False,
+2026-12-25T10:04:46Z,bobrium,315.93,133099,FOUNDER BOBR,10,10,0,False,False,False,
+2026-12-25T10:04:46Z,bobrium,315.93,133101,LEGENDARY BOBR,50,50,0,False,False,False,
+2026-12-25T10:04:46Z,bobrium,315.93,133102,BOBRIUM PIONEER,100,100,0,False,False,False,
