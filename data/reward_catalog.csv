@@ -406,7 +406,7 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 132605,WhoAmI,BOT OS Profile,150,150,False,False,False,2026-12-11T20:04:59Z
 132664,kingdoms-tcg--the-expansion,The Collector's Very Important Patron (V.I.P.),555,300,False,False,False,2026-12-05T10:05:20Z
 132746,tiny-dungeon-ed-10-aniversario,TINY DUNGEON 10º ANIVERSARIO DE LUXE,150,100,True,False,False,2026-12-25T10:04:46Z
-132748,tiny-dungeon-ed-10-aniversario,TINY DUNGEON 10º ANIVERSARIO,70,50,False,False,False,2026-12-25T10:04:46Z
+132748,tiny-dungeon-ed-10-aniversario,TINY DUNGEON 10º ANIVERSARIO,60,50,False,False,False,2026-12-26T20:05:03Z
 132752,tiny-dungeon-ed-10-aniversario,CRÓNICAS DEL VIEJO REINO,30,30,False,False,False,2026-12-25T10:04:46Z
 132763,Era-of-Pioneers,Era Of Pioneers - Deluxe - All In (One Box),116,89,False,False,False,2026-12-25T10:04:46Z
 132819,kingdoms-tcg--the-expansion,The Collector's Patron,230,150,False,False,False,2026-12-25T10:04:46Z
@@ -445,6 +445,8 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 133463,scoundrels,Master's in Crime Pledge,431,389,False,False,False,2026-12-25T10:04:46Z
 133464,scoundrels,Scoundrels & S.T.A.L.K.E.R. Ultimate Bundle,737,659,False,False,False,2026-12-25T10:04:46Z
 133691,tiny-dungeon-ed-10-aniversario,TIENDAS: 3 PACKS DE LUXE,200,200,False,False,False,2026-12-25T10:04:46Z
+133692,tiny-dungeon-ed-10-aniversario,Copia Digital Tiny Dungeon 10º Aniversario,15,15,False,False,False,2026-12-26T20:05:03Z
+133775,tiny-dungeon-ed-10-aniversario,TINY DUNGEON 10º ANIVERSARIO (Solo Libros),60,60,False,False,False,2026-12-26T20:05:03Z
 71502,starheroes,All Four Starter Decks,75,75,False,False,False,2026-11-26T10:05:28Z
 80695,the-final-curse-of-dracula,Commoner,14,14,False,False,False,2026-12-25T10:04:46Z
 80713,the-final-curse-of-dracula,Villager,19,19,False,False,False,2026-12-25T10:04:46Z
