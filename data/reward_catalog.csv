@@ -10,6 +10,7 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 106084,microcosm,Professor Bundle,295,250,False,False,False,2026-11-21T20:05:40Z
 106085,microcosm,Senior Scientist Bundle,125,99,True,False,False,2026-11-21T20:05:40Z
 106086,microcosm,Research Assistant Bundle,102,84,False,False,False,2026-11-21T20:05:40Z
+108201,today-ji,Todai-ji,39.95,29.95,False,False,False,2026-12-29T20:04:54Z
 109719,low-orbit-online,Basic game development support,10,10,True,False,False,2026-12-28T20:04:43Z
 111207,sunlits-eulogy,Sunlit's Eulogy,72,72,True,False,False,2026-12-16T22:44:14Z
 117794,Era-of-Pioneers,Era of Pioneers - Deluxe,78,57,True,False,False,2026-12-28T20:04:43Z
@@ -409,6 +410,7 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 132748,tiny-dungeon-ed-10-aniversario,TINY DUNGEON 10º ANIVERSARIO,60,50,False,False,False,2026-12-28T20:04:43Z
 132752,tiny-dungeon-ed-10-aniversario,CRÓNICAS DEL VIEJO REINO,30,30,False,False,False,2026-12-28T20:04:43Z
 132763,Era-of-Pioneers,Era Of Pioneers - Deluxe - All In (One Box),116,89,False,False,False,2026-12-28T20:04:43Z
+132777,today-ji,Todai-ji Bundle Early [first 72 hours],96.75,49.99,True,False,False,2026-12-29T20:04:54Z
 132819,kingdoms-tcg--the-expansion,The Collector's Patron,230,150,False,False,False,2026-12-28T20:04:43Z
 132820,kingdoms-tcg--the-expansion,The Collector's Apprentice,140,75,False,False,False,2026-12-28T20:04:43Z
 132821,kingdoms-tcg--the-expansion,The Collector,1005,750,False,False,False,2026-12-28T20:04:43Z
@@ -447,6 +449,8 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 133691,tiny-dungeon-ed-10-aniversario,TIENDAS: 3 PACKS DE LUXE,200,200,False,False,False,2026-12-28T20:04:43Z
 133692,tiny-dungeon-ed-10-aniversario,Copia Digital Tiny Dungeon 10º Aniversario,15,15,False,False,False,2026-12-28T20:04:43Z
 133775,tiny-dungeon-ed-10-aniversario,TINY DUNGEON 10º ANIVERSARIO (Solo Libros),60,60,False,False,False,2026-12-28T20:04:43Z
+133793,today-ji,Todai-ji Bundle,96.75,54.99,False,False,False,2026-12-29T20:04:54Z
+135035,kingdoms-tcg--the-expansion,Toss a Coin,10,10,False,False,False,2026-12-29T20:04:54Z
 71502,starheroes,All Four Starter Decks,75,75,False,False,False,2026-11-26T10:05:28Z
 80695,the-final-curse-of-dracula,Commoner,14,14,False,False,False,2026-12-28T20:04:43Z
 80713,the-final-curse-of-dracula,Villager,19,19,False,False,False,2026-12-28T20:04:43Z
