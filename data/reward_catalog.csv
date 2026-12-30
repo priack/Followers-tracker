@@ -411,9 +411,9 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 132752,tiny-dungeon-ed-10-aniversario,CRÓNICAS DEL VIEJO REINO,30,30,False,False,False,2026-12-28T20:04:43Z
 132763,Era-of-Pioneers,Era Of Pioneers - Deluxe - All In (One Box),116,89,False,False,False,2026-12-28T20:04:43Z
 132777,today-ji,Todai-ji Bundle Early [first 72 hours],96.75,49.99,True,False,False,2026-12-29T20:04:54Z
-132819,kingdoms-tcg--the-expansion,The Collector's Patron,230,150,False,False,False,2026-12-28T20:04:43Z
+132819,kingdoms-tcg--the-expansion,The Collector's Patron,230,75,False,False,False,2026-12-30T20:04:54Z
 132820,kingdoms-tcg--the-expansion,The Collector's Apprentice,140,75,False,False,False,2026-12-28T20:04:43Z
-132821,kingdoms-tcg--the-expansion,The Collector,1005,750,False,False,False,2026-12-28T20:04:43Z
+132821,kingdoms-tcg--the-expansion,The Original Collector,1005,750,False,False,False,2026-12-30T20:04:54Z
 132857,the-waste-of-parts-siren-signals,Siren Signals Expansion + Mech Miniature,79,59,False,False,False,2026-12-18T10:04:27Z
 132859,the-waste-of-parts-siren-signals,The Waste of Parts + Siren Signals,188,148,True,False,False,2026-12-18T10:04:27Z
 132869,scoundrels,Scoundrels Deluxe Pledge,160,155,False,False,False,2026-12-25T10:04:46Z
@@ -443,7 +443,7 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 133135,dark-blood-anathema,Damnation Pledge,109,109,False,False,False,2026-12-23T15:37:16Z
 133149,junkworld-gdr,Bundle of Doom - Digital Edition,212,159,False,False,False,2026-12-30T10:04:44Z
 133365,kingdoms-tcg--the-expansion,The Collector's Very Important Patron (V.I.P.),554.99,299.99,False,False,False,2026-12-28T20:04:43Z
-133366,kingdoms-tcg--the-expansion,The Original Collector,1004.99,749.99,False,False,False,2026-12-28T20:04:43Z
+133366,kingdoms-tcg--the-expansion,The Collector,1004.99,749.99,False,False,False,2026-12-30T20:04:54Z
 133367,kingdoms-tcg--the-expansion,Original Ye Olde Shoppe,1034.99,599.99,False,False,False,2026-12-28T20:04:43Z
 133393,UOC-dragonrealm,LGS TIER ONE,600,600,False,False,False,2026-12-28T20:04:43Z
 133394,UOC-dragonrealm,LGS TIER TWO,860,860,False,False,False,2026-12-28T20:04:43Z
