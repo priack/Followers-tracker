@@ -429,6 +429,8 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 132953,UOC-dragonrealm,Big Ol Bundle,410,410,False,False,False,2026-12-28T20:04:43Z
 132954,UOC-dragonrealm,Booster Box,140,140,False,False,False,2026-12-28T20:04:43Z
 133015,kingdoms-tcg--the-expansion,The Fiend,230,180,True,False,False,2026-12-28T20:04:43Z
+133048,junkworld-gdr,Digital Combo,45,40,False,False,False,2026-12-30T10:04:44Z
+133055,junkworld-gdr,Ready to Play - Digital Edition,71,60,False,False,False,2026-12-30T10:04:44Z
 133098,bobrium,FOREST SUPPORTER,5,5,False,False,False,2026-12-28T20:04:43Z
 133099,bobrium,FOUNDER BOBR,10,10,False,False,False,2026-12-28T20:04:43Z
 133100,bobrium,ARCANE WARRIOR,25,25,True,False,False,2026-12-28T20:04:43Z
@@ -439,6 +441,7 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 133130,dark-blood-anathema,Dark Blood - Reprint,150,150,False,False,False,2026-12-23T15:37:16Z
 133132,dark-blood-anathema,Profane Pledge,239,239,True,False,False,2026-12-23T15:37:16Z
 133135,dark-blood-anathema,Damnation Pledge,109,109,False,False,False,2026-12-23T15:37:16Z
+133149,junkworld-gdr,Bundle of Doom - Digital Edition,212,159,False,False,False,2026-12-30T10:04:44Z
 133365,kingdoms-tcg--the-expansion,The Collector's Very Important Patron (V.I.P.),554.99,299.99,False,False,False,2026-12-28T20:04:43Z
 133366,kingdoms-tcg--the-expansion,The Original Collector,1004.99,749.99,False,False,False,2026-12-28T20:04:43Z
 133367,kingdoms-tcg--the-expansion,Original Ye Olde Shoppe,1034.99,599.99,False,False,False,2026-12-28T20:04:43Z
@@ -450,7 +453,7 @@ product_id,project_url_name,reward_name,price,effective_price,is_featured,is_mos
 133692,tiny-dungeon-ed-10-aniversario,Copia Digital Tiny Dungeon 10º Aniversario,15,15,False,False,False,2026-12-28T20:04:43Z
 133775,tiny-dungeon-ed-10-aniversario,TINY DUNGEON 10º ANIVERSARIO (Solo Libros),60,60,False,False,False,2026-12-28T20:04:43Z
 133793,today-ji,Todai-ji Bundle,96.75,54.99,False,False,False,2026-12-29T20:04:54Z
-135035,kingdoms-tcg--the-expansion,Toss a Coin,10,10,False,False,False,2026-12-29T20:04:54Z
+135035,kingdoms-tcg--the-expansion,Toss us a Coin,10,10,False,False,False,2026-12-30T10:04:44Z
 71502,starheroes,All Four Starter Decks,75,75,False,False,False,2026-11-26T10:05:28Z
 80695,the-final-curse-of-dracula,Commoner,14,14,False,False,False,2026-12-28T20:04:43Z
 80713,the-final-curse-of-dracula,Villager,19,19,False,False,False,2026-12-28T20:04:43Z
